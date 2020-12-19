@@ -1,0 +1,7 @@
+==Install==
+===NodeJS===
+===NPM===
+
+Welcome to the LearnFromPH wiki!
+
+==Setup==
