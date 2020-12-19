@@ -3,5 +3,8 @@
 ===NPM===
 
 Welcome to the LearnFromPH wiki!
+<source lang="sql">
+select * from dual;
+</source>
 
 ==Setup==
